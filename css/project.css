@@ -584,6 +584,22 @@ body.theme-ecofarm .hero-devices-slot img { top: 65%; }
    lists its tech stack alongside Figma/UI/Problem, e.g. Colombia) instead
    of sharing the row with the button — same badge size/hover as always */
 .project-badges--full, .project-badges--docs { margin-top: 1.6rem; row-gap: 1.6rem; }
+/* the link badges and the write-up badges stack as one column, so both rows
+   start at the same left edge. The footer is space-between, so a loose second
+   row would otherwise sit under the button instead of under the badges. */
+.project-badges-col {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  justify-content: start;
+  column-gap: 2.6rem; row-gap: 1.6rem;
+}
+/* both rows borrow the wrapper s columns, so a badge lines up with the one
+   above it even when its label is wider (Wireframes under Figma, and
+   Architecture under GitHub, whose labels are shorter than theirs). */
+.project-badges-col > .project-badges {
+  display: grid; grid-template-columns: subgrid; grid-column: 1 / -1;
+  margin-top: 0;
+}
 
 /* Dashboard, Colombia and TechXpress get extra breathing room in this
    section — more gap between the mockup and the title/description/button
