@@ -583,7 +583,7 @@ body.theme-ecofarm .hero-devices-slot img { top: 65%; }
 /* a badges row that stands on its own below "Ver web" (used when a page
    lists its tech stack alongside Figma/UI/Problem, e.g. Colombia) instead
    of sharing the row with the button — same badge size/hover as always */
-.project-badges--full { margin-top: 1.6rem; row-gap: 1.6rem; }
+.project-badges--full, .project-badges--docs { margin-top: 1.6rem; row-gap: 1.6rem; }
 
 /* Dashboard, Colombia and TechXpress get extra breathing room in this
    section — more gap between the mockup and the title/description/button
