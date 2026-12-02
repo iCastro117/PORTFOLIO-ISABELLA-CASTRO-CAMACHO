@@ -5,7 +5,7 @@
 /* ---------- DATA (edit freely) ---------- */
 const TOOL = (name) => name === "wix" ? "assets/proyectos/wix.png" : `assets/tools/${name}.svg`;
 
-// 24 projects → 4 pages of 6. Tools per project are the real stack of each one.
+// 25 projects → 5 pages of 6. Tools per project are the real stack of each one.
 // Projects 8/9/10 and 13/14/15 were swapped (with their thumbnail images in
 // assets/proyectos/) per request; then Psychological Monitor (originally
 // #13) moved #8 → #11 → #13, swapping each time with whatever was there.
@@ -34,11 +34,12 @@ const PROJECT_TAGS = [
   ["indesign"],
   ["python", "json"],
   ["html", "css", "javascript", "figma"],
+  ["figma"],
 ];
 // projects with their own case-study page — everything else falls back to
 // the generic Grow placeholder title/link until it gets its own page too
 const PROJECT_PAGES = {
-  0: { title: "Grow, Organic & Healthy Food", titleEs: "Grow, Alimentos Orgánicos y Saludables", link: "project-grow.html" },
+  0: { title: "Lumivex, Camera E-commerce UX/UI Design", titleEs: "Lumivex, Diseño UX/UI de E-commerce de Cámaras", link: "project-lumivex.html" },
   1: { title: "Plant.io, Indoor Plants for a Better Life", titleEs: "Plant.io, Plantas de Interior para una Vida Mejor", link: "project-plant.html" },
   2: { title: "Dashboard, Car Sales", titleEs: "Dashboard, Ventas de Vehículos", link: "project-dashboard.html" },
   3: { title: "Colombia Canta y Encanta, UX/UI Analysis & Redesign", titleEs: "Colombia Canta y Encanta, Análisis y Rediseño UX/UI", link: "project-colombia.html" },
@@ -62,6 +63,7 @@ const PROJECT_PAGES = {
   21: { title: "Coffee Magazine Design", titleEs: "Diseño de Revista de Café", link: "project-coffeemag.html" },
   22: { title: "Brush, Agentic Design-to-Code Auditor", titleEs: "Brush, Auditor Agéntico de Diseño a Código", link: "project-brush.html" },
   23: { title: "BioFog Panel, Fog Water Harvesting Research Site", titleEs: "BioFog Panel, Sitio del Proyecto de Captación de Agua de Niebla", link: "project-biofog.html" },
+  24: { title: "Grow, Organic & Healthy Food", titleEs: "Grow, Alimentos Orgánicos y Saludables", link: "project-grow.html" },
 };
 const PROJECT_SUB = { en: "E-commerce Web Site", es: "Sitio Web de Comercio Electrónico" };
 // rebuilt on every render (not just once) so it always reflects the
